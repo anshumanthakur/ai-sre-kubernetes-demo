@@ -1,0 +1,7 @@
+# Isolated namespace for the demo shop stack.
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: shopdemo
+  labels:
+    app.kubernetes.io/part-of: shopdemo
